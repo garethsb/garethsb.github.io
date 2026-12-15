@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gareth Sylvester-Bradley</title>
+<meta name="description" content="Gareth Sylvester-Bradley, Distinguished Engineer at NVIDIA. Open-source software, articles and talks on MXL, NMOS and the Dynamic Media Facility.">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/31761158?v=4&amp;s=64">
+<style>
+  :root {
+    --fg: #1d2330;
+    --muted: #5b6475;
+    --line: #dde2ea;
+    --card: #ffffff;
+    --bg: #f4f6f9;
+    --accent: #2d75c7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+  }
+  header, main { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header {
+    padding-top: 40px;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    box-shadow: 0 0 0 4px var(--card);
+    flex: none;
+  }
+  .intro { flex: 1; min-width: 280px; }
+  h1 { font-size: 26px; margin: 0; }
+  .intro .role { font-size: 16px; color: var(--muted); margin: 0 0 12px; }
+  .intro p { margin: 0 0 12px; font-size: 14px; }
+  .contact { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+  h2 { font-size: 22px; margin: 40px 0 12px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(380px, 100%), 1fr));
+    gap: 12px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .card h3 { font-size: 17px; margin: 0 0 2px; }
+  .card .repo { font-size: 13px; color: var(--muted); }
+  .card p { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
+  ul.list { list-style: none; margin: 0; padding: 0; }
+  ul.list li {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 16px;
+    margin-bottom: 8px;
+  }
+  ul.list .meta { display: block; font-size: 15px; color: var(--muted); }
+  h3.year { font-size: 15px; font-weight: 600; color: var(--muted); margin: 20px 0 8px; }
+  h3.year:first-of-type { margin-top: 0; }
+  main { padding-bottom: 32px; }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="avatar" src="https://avatars.githubusercontent.com/u/31761158?v=4&amp;s=400" alt="Photo of Gareth Sylvester-Bradley">
+  <div class="intro">
+    <h1>Gareth Sylvester-Bradley</h1>
+    <p class="role">Distinguished Engineer, NVIDIA &middot; <a href="https://www.televisionacademy.com/awards/engineering-emmys/winners#:~:text=AMWA%20NMOS%20discovery%2C%20registration%20and%20connection">Engineering Emmy&reg; Award Winner for AMWA NMOS</a></p>
+    <p>I'm the software architect for NVIDIA's real-time AI platform for multi-vendor live media production and broadcasting.
+    I contribute to the EBU Dynamic Media Facility initiative and the AMWA Networked Media Open Specifications (NMOS),
+    focusing on hardware-accelerated systems and the generic IT layers that make media infrastructure open, flexible and scalable.</p>
+    <div class="contact">
+      <a href="https://github.com/garethsb">GitHub</a>
+      <a href="https://www.linkedin.com/in/gareth-sylvester-bradley/">LinkedIn</a>
+      <a href="mailto:garethsb@nvidia.com">garethsb@nvidia.com</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<h2>Selected Projects</h2>
+<div class="cards">
+  <div class="card">
+    <h3><a href="https://garethsb.github.io/awesome-dmf/">Awesome DMF</a></h3>
+    <a class="repo" href="https://github.com/garethsb/awesome-dmf">garethsb/<strong>awesome-dmf</strong></a>
+    <p>Open-source libraries, tools and projects implementing MXL and NMOS for the EBU/AMWA Dynamic Media Facility.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://garethsb.github.io/nmospoker/">NMOSPoker</a></h3>
+    <a class="repo" href="https://github.com/garethsb/nmospoker">garethsb/<strong>nmospoker</strong></a>
+    <p>Validate NMOS JSON against the JSON Schemas in AMWA specification repositories.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/garethsb/mxl-nmos-c-example">MXL + NvNmos C API Example</a></h3>
+    <a class="repo" href="https://github.com/garethsb/mxl-nmos-c-example">garethsb/<strong>mxl-nmos-c-example</strong></a>
+    <p>Example producer and consumer applications combining the MXL SDK and NvNmos.</p>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/garethsb/nmos-cpp-examples">nmos-cpp Examples</a></h3>
+    <a class="repo" href="https://github.com/garethsb/nmos-cpp-examples">garethsb/<strong>nmos-cpp-examples</strong></a>
+    <p>Example applications that use the nmos-cpp library as a dependency.</p>
+  </div>
+</div>
+
+<h2>Selected Articles, Talks and Papers</h2>
+
+<h3 class="year">2026</h3>
+<ul class="list">
+  <li>
+    <a href="https://www.linkedin.com/pulse/nmospoker-nmos-json-validator-gareth-sylvester-bradley-2rgfe">NMOSPoker: NMOS JSON validator</a>
+    <span class="meta">LinkedIn article &middot; Dec</span>
+  </li>
+  <li>
+    <a href="https://www.linkedin.com/pulse/sdpoker-now-web-application-gareth-sylvester-bradley-cezxe">SDPoker is now a web application</a>
+    <span class="meta">LinkedIn article &middot; Nov</span>
+  </li>
+  <li>
+    <a href="https://tech.ebu.ch/publications/presentations/2026/MXL/mxl-v1-1-launch-party">MXL v1.1 Launch Party</a>
+    <span class="meta">EBU, with Félix Poulin and others &middot; Oct</span>
+  </li>
+  <li>
+    <a href="https://www.linkedin.com/pulse/orchestrating-multi-vendor-media-functions-dynamic-sylvester-bradley-uimfe">Orchestrating multi-vendor Media Functions for the Dynamic Media Facility</a>
+    <span class="meta">LinkedIn article &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://www.linkedin.com/pulse/nmos-bridge-gareth-sylvester-bradley-kk3re">An NMOS Bridge</a>
+    <span class="meta">LinkedIn article &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://www.ibc.org/accelerating-innovation/reports/multi-vendor-multi-runtime-media-function-orchestration-for-the-dynamic-media-facility/22794">Multi-Vendor, Multi-Runtime Media Function Orchestration for the Dynamic Media Facility</a>
+    <span class="meta">IBC Technical Paper, with Kartikey Agrawal and Harsh Sinha &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://tech.ebu.ch/publications/presentations/2026/ibc_open_source_meetup/gst-nmos-rs">gst-nmos-rs</a>
+    <span class="meta">EBU Open Source Meetup at IBC &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://tech.ebu.ch/publications/presentations/2026/nts2026/kubernetes-for-live-applications">Kubernetes for Live Applications</a>
+    <span class="meta">EBU Network Technology Seminar &middot; Jun</span>
+  </li>
+  <li>
+    <a href="https://www.nabshow.com/las-vegas/videos/2026/dmf-connection-management-applying-nmos-to-mxl/">DMF Connection Management: Applying NMOS to MXL</a>
+    <span class="meta">NAB Show &middot; Apr</span>
+  </li>
+</ul>
+
+<h3 class="year">2025</h3>
+<ul class="list">
+  <li>
+    <a href="https://tech.ebu.ch/publications/presentations/2025/ibc2025/dmf-meetup">DMF Meetup</a>
+    <span class="meta">EBU at IBC, with Peter Brightwell, Félix Poulin and others &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://tech.ebu.ch/publications/presentations/2025/nts-mcs_2025_shared/dmf-control">DMF control</a>
+    <span class="meta">EBU Network Technology Seminar, with Peter Brightwell &middot; Jun</span>
+  </li>
+  <li>
+    <a href="https://www.nvidia.com/en-us/on-demand/session/gtc25-s72563/">Connecting NIM to Uncompressed Audio/Video Pipelines With Holoscan for Media</a>
+    <span class="meta">NVIDIA GTC &middot; Mar</span>
+  </li>
+  <li>
+    <a href="https://developer.nvidia.com/blog/supercharging-live-media-workflows-with-nvidia-nim-and-nvidia-holoscan-for-media/">Supercharging Live Media Workflows with NVIDIA NIM and NVIDIA Holoscan for Media</a>
+    <span class="meta">NVIDIA Technical Blog &middot; Mar</span>
+  </li>
+</ul>
+
+<h3 class="year">2024</h3>
+<ul class="list">
+  <li>
+    <a href="https://www.linkedin.com/pulse/nmos-node-startup-gareth-sylvester-bradley-nbctc">NMOS Node Startup</a>
+    <span class="meta">LinkedIn article &middot; Nov</span>
+  </li>
+  <li>
+    <a href="https://tech.ebu.ch/publications/presentations/ibc2024/nmos">NMOS and Chill: Kickstart Your Implementation</a>
+    <span class="meta">EBU Open Source Meetup at IBC, with Pedro Ferreira &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://developer.nvidia.com/blog/transform-live-media-pipelines-with-nvidia-holoscan-for-media/">Transform Live Media Pipelines with NVIDIA Holoscan for Media</a>
+    <span class="meta">NVIDIA Technical Blog &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://developer.nvidia.com/blog/next-generation-live-media-apps-on-repurposable-clusters-with-nvidia-holoscan-for-media/">Next-Generation Live Media Apps on Repurposable Clusters with NVIDIA Holoscan for Media</a>
+    <span class="meta">NVIDIA Technical Blog &middot; Apr</span>
+  </li>
+  <li>
+    <a href="https://developer.nvidia.com/blog/streamline-live-media-application-development-with-new-features-in-nvidia-holoscan-for-media/">Streamline Live Media Application Development with New Features in NVIDIA Holoscan for Media</a>
+    <span class="meta">NVIDIA Technical Blog &middot; Mar</span>
+  </li>
+</ul>
+
+<h3 class="year">2023</h3>
+<ul class="list">
+  <li>
+    <a href="https://developer.nvidia.com/blog/software-defined-broadcast-with-nvidia-holoscan-for-media/">Software-Defined Broadcast with NVIDIA Holoscan for Media</a>
+    <span class="meta">NVIDIA Technical Blog &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://aimsalliance.org/document/bringing-up-a-nmos-capable-st-2110-media-processing-node-in-30-minutes/">Bringing Up a NMOS-Capable ST 2110 Media Processing Node in 30 Minutes</a>
+    <span class="meta">IP Showcase at IBC, with Thomas True &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://doi.org/10.5594/JMI.2023.3241298">COTS Platform for Media Production Everywhere</a>
+    <span class="meta">SMPTE Motion Imaging Journal, with Thomas True &middot; Mar</span>
+  </li>
+</ul>
+
+<h3 class="year">2022</h3>
+<ul class="list">
+  <li>
+    <a href="https://doi.org/10.5594/JMI.2022.3196726">Foundations for New Media Nodes</a>
+    <span class="meta">SMPTE Motion Imaging Journal, with Richard Hastie and Thomas True &middot; Oct</span>
+  </li>
+  <li>
+    <a href="https://tech.ebu.ch/publications/software-definable-broadcast">Software definable broadcast</a>
+    <span class="meta">EBU Network Technology Seminar, with Richard Hastie &middot; Jun</span>
+  </li>
+</ul>
+
+<h3 class="year">2020</h3>
+<ul class="list">
+  <li>
+    <a href="https://www.youtube.com/watch?v=jTsO3lj5Zk0">NMOS: Ready, Steady, Go!</a>
+    <span class="meta">AIMS IP Oktoberfest, with Félix Poulin and Richard Hastie &middot; Sep</span>
+  </li>
+  <li>
+    <a href="https://doi.org/10.5594/JMI.2020.3009549">Report from AMWA, VSF and JT-NM</a>
+    <span class="meta">SMPTE Motion Imaging Journal, with Brad Gilmer and others &middot; Sep</span>
+  </li>
+</ul>
+
+<h3 class="year">2019</h3>
+<ul class="list">
+  <li>
+    <a href="https://aimsalliance.org/document/amwa-nmos-automated-testing/">AMWA NMOS Automated Testing</a>
+    <span class="meta">IP Showcase at IBC, with Andrew Bonney &middot; Sep</span>
+  </li>
+</ul>
+
+<h3 class="year">2018</h3>
+<ul class="list">
+  <li>
+    <a href="https://doi.org/10.5594/M001842">Scalability and Performance of the AMWA IS-04 and IS-05 NMOS Specifications for Networked Media</a>
+    <span class="meta">SMPTE Annual Technical Conference, with Rob Porter &middot; Oct</span>
+  </li>
+</ul>
+
+</main>
+
+</body>
+</html>
